@@ -1,0 +1,16 @@
+[
+  {
+    "id": "YC-DEMO-0001",
+    "chapter": "高一上第三章 多項式",
+    "section": "3-1 多項式的運算",
+    "knowledge_point": "知識點A：多項式的定義",
+    "unit": "A-1：認識多項式",
+    "question_type": "題型一：多項式判定",
+    "number": "1",
+    "question": "下列哪些為 x 的多項式？",
+    "answer": "(1)(2)",
+    "explanation": "零次多項式也是 x 的多項式；x 不得出現在分母、根式、絕對值內。",
+    "difficulty": "基礎",
+    "points": 5
+  }
+]
